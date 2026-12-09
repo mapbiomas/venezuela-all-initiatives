@@ -14,6 +14,8 @@ MapBiomas Venezuela is an initiative that monitors land use and land cover chang
 
 - [**Water (Collection 4)**](https://github.com/mapbiomas/venezuela-water-collection-4) provides scripts for monthly surface-water mapping, annual water-body classification, and glacier mapping.
 
+- [**Fire (Collection 1)**](https://github.com/mapbiomas/venezuela-fire-collection-1) provides scripts for mapping burned areas across Venezuela from 2015 to 2025 using 30 m Landsat imagery.
+
 ## Getting Started
 
 To run any of the scripts you will need:
